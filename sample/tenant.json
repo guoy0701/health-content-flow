@@ -1,0 +1,16 @@
+{
+  "tenant": "示例区健康教育所",
+  "org_code": "DEMO-HEALTH-01",
+  "members": [
+    {"user": "zhang", "name": "张编辑", "roles": ["editor"]},
+    {"user": "li", "name": "李医生", "roles": ["medical"]},
+    {"user": "wang", "name": "王主任", "roles": ["chief"]},
+    {"user": "zhao", "name": "赵编辑", "roles": ["editor"]}
+  ],
+  "ai_label": {
+    "explicit_text": "本内容由人工智能辅助生成，已经医学审核",
+    "content_producer": "DEMO-HEALTH-01",
+    "content_propagator": "DEMO-HEALTH-01"
+  },
+  "disclaimer": "科普内容仅供参考，不能代替医生面诊；如有不适请及时就医。"
+}
